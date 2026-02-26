@@ -16,7 +16,7 @@ Fast temperature-threshold probabilities for prediction-market style decisions, 
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/quick-forecast-terminal.git
+git clone https://github.com/powoso/quick-forecast-terminal.git
 cd quick-forecast-terminal
 ```
 
